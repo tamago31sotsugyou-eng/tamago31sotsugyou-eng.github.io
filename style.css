@@ -607,22 +607,23 @@ section {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 2.5rem;
+  grid-template-columns: 1fr;
+  gap: 0;
 }
 
 .cast-item {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 120px 1fr;
   align-items: baseline;
-  gap: 1rem;
-  padding-block: 0.65rem;
+  gap: 0.3rem 1.5rem;
+  padding-block: 0.72rem;
   border-bottom: 1px solid var(--line);
 }
 
 .cast-role {
   font-size: 0.88rem;
   color: var(--muted);
+  white-space: nowrap;
 }
 
 .cast-role rt {
@@ -854,9 +855,12 @@ a.sns-row:hover {
     width: 100%;
   }
 
-  .flyer-grid,
-  .cast-grid {
+  .flyer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .cast-item {
+    grid-template-columns: 108px 1fr;
   }
 
   .info-row,
