@@ -21,9 +21,9 @@
   <!-- Webフォント（Google Fonts：未読込時はOS標準フォントで表示） -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@700&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css?v=3">
 </head>
 <body>
   <!-- ヘッダー（白背景・固定1行） -->
@@ -57,7 +57,16 @@
       <div class="container hero-grid">
         <div class="hero-body">
           <p class="hero-unit">劇団ケッペキ 2026年度卒業公演<br>卒業ユニット Catch me! エッグトス公演</p>
-          <h1 class="hero-title">卵塔</h1>
+          <h1 class="hero-title">
+            <img
+              src="./images/title-logo.png"
+              alt="卵塔"
+              class="hero-title-img"
+              onload="this.closest('.hero-title').classList.add('has-logo');"
+              onerror="this.style.display='none';"
+            >
+            <span class="hero-title-text">卵塔</span>
+          </h1>
           <p class="hero-credit">作・演出　高野皓太</p>
 
           <div class="hero-meta">
@@ -74,25 +83,15 @@
         </div>
 
         <div class="hero-mark" aria-hidden="true">
-          <span>卵塔</span>
+          <img
+            src="./images/title-logo-vertical.png"
+            alt=""
+            class="hero-mark-img"
+            onload="this.closest('.hero-mark').classList.add('has-logo');"
+            onerror="this.style.display='none';"
+          >
+          <span class="hero-mark-text">卵塔</span>
         </div>
-      </div>
-    </section>
-
-    <!-- お知らせ -->
-    <section id="news" class="section">
-      <div class="container container-narrow">
-        <h2 class="section-title">お知らせ</h2>
-        <ul class="news-list">
-          <li class="news-item">
-            <time datetime="2027-01-01">2027.01.01</time>
-            <p>特設サイトを公開しました。フライヤー画像・会場アクセス等の詳細は順次更新します。</p>
-          </li>
-          <li class="news-item">
-            <time datetime="2027-01-01">2027.01.01</time>
-            <p>ご予約フォームを公開しました。下記「ご予約」よりお申し込みいただけます。</p>
-          </li>
-        </ul>
       </div>
     </section>
 
@@ -373,6 +372,6 @@
   <!-- URLコピー通知 -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./script.js"></script>
+  <script src="./script.js?v=3"></script>
 </body>
 </html>
