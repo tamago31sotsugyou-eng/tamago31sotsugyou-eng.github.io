@@ -838,4 +838,42 @@ a.sns-row:hover {
   .staff-row {
     grid-template-columns: 1fr;
   }
+   /* ran.png と tou.png を直接並べる設定 */
+.hero-title-pair {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.2rem, 0.6vw, 0.45rem);
+}
+
+.hero-glyph {
+  height: clamp(3.8rem, 9.5vw, 6.2rem);
+  width: auto;
+  mix-blend-mode: multiply;
+}
+
+.hero-mark-pair {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  gap: 0;
+}
+
+.hero-mark-glyph {
+  height: 92px;
+  width: auto;
+  mix-blend-mode: multiply;
+}
+
+@media (max-width: 720px) {
+  .hero-mark-pair {
+    padding: 8px;
+  }
+
+  .hero-mark-glyph {
+    height: 44px;
+  }
+}
+
 }
