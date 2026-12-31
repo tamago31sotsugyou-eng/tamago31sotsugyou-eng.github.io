@@ -13,7 +13,7 @@
   <meta property="og:locale" content="ja_JP">
   <meta property="og:site_name" content="劇団ケッペキ 2026年度卒業公演『卵塔』">
   <meta property="og:title" content="『卵塔』｜劇団ケッペキ 2026年度卒業公演">
-  <meta property="og:description" content="頭に光球を戴く巨大卵塔型人工島。そのふもとで22年ぶりに現実を授かった半身の男が、玉座へと向かう〈旅の機械〉の稼働中に、ある〈チェス・ゲーム〉を提案する―――">
+  <meta property="og:description" content="頭に光球を戴く巨大卵塔型人工島。そのふもとで22年ぶりに現実を授かった半身の男が、玉座へと向かう〈旅の機械〉の稼働中に、ある〈チェス・ゲーム〉を提案する———">
   <meta property="og:url" content="https://example.github.io/your-repo/">
   <meta property="og:image" content="https://example.github.io/your-repo/images/ogp.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@700&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./style.css?v=4">
+  <link rel="stylesheet" href="./style.css?v=5">
 </head>
 <body>
   <!-- ヘッダー（白背景・固定1行） -->
@@ -57,10 +57,26 @@
       <div class="container hero-grid">
         <div class="hero-body">
           <p class="hero-unit">劇団ケッペキ 2026年度卒業公演<br>卒業ユニット Catch me! エッグトス公演</p>
-          <h1 class="hero-title hero-title-pair">
-  <img src="./images/ran.png" alt="卵塔" class="hero-glyph">
-  <img src="./images/tou.png" alt="" class="hero-glyph">
-</h1>
+
+          <h1 class="hero-title">
+            <span class="glyph-pair glyph-pair-row">
+              <img
+                src="./images/ran.png"
+                alt="卵"
+                class="glyph-img glyph-ran"
+                decoding="async"
+                onerror="this.closest('.glyph-pair').classList.add('is-fallback');"
+              >
+              <img
+                src="./images/tou.png"
+                alt="塔"
+                class="glyph-img glyph-tou"
+                decoding="async"
+                onerror="this.closest('.glyph-pair').classList.add('is-fallback');"
+              >
+              <span class="glyph-fallback glyph-fallback-row">卵塔</span>
+            </span>
+          </h1>
 
           <p class="hero-credit">作・演出　髙野皓太</p>
 
@@ -77,11 +93,25 @@
           </div>
         </div>
 
-        <div class="hero-mark hero-mark-pair" aria-hidden="true">
-  <img src="./images/ran.png" alt="" class="hero-mark-glyph">
-  <img src="./images/tou.png" alt="" class="hero-mark-glyph">
-</div>
-
+        <div class="hero-mark" aria-hidden="true">
+          <span class="glyph-pair glyph-pair-col">
+            <img
+              src="./images/ran.png"
+              alt=""
+              class="glyph-img glyph-ran"
+              decoding="async"
+              onerror="this.closest('.glyph-pair').classList.add('is-fallback');"
+            >
+            <img
+              src="./images/tou.png"
+              alt=""
+              class="glyph-img glyph-tou"
+              decoding="async"
+              onerror="this.closest('.glyph-pair').classList.add('is-fallback');"
+            >
+            <span class="glyph-fallback glyph-fallback-col">卵塔</span>
+          </span>
+        </div>
       </div>
     </section>
 
@@ -96,7 +126,7 @@
           ある〈チェス・ゲーム〉を提案する―――
         </blockquote>
         <p class="story-body">
-          22年前の夏越の祓。半年の欲望を「こも」の輪にくぐらせて清算する日に「美丈夫」は、零と七を結ぶ水鏡のむこうへ足〉を滑らせてしまった。物語は、謎の祭司「請け花」が彼に22年越しの現実を授けるところから始まる。一方、現実の巨大卵塔型人工島。その王座につく「Bishop」はみずから洋服の落としものを回収するため騙馬の「バンカー」にまたがり、塔のふもと（オキソ）の浜に構える「金と銀」の家を訪ねる。その家の裏手に飛来してきた78体の不気味な人形「サンクス」は、光の商人「牙僧」によれば、の浜に流れついたチェス駒であるらしいのだが、その真実こそ不確かなものだ。明くる日、それぞれの故郷をめぐる彼らの欲望が「エリカ」の作る〈旅の機械〉に集結し、塔の上階（タマメ）を目指す〈チェス・ゲーム〉を駆動するまでは―
+          22年前の夏越の祓。半年の欲望を「こも」の輪にくぐらせて清算する日に「美丈夫」は、零と七を結ぶ水鏡のむこうへ〈足〉を滑らせてしまった。物語は、謎の祭司「請け花」が彼に22年越しの現実を授けるところから始まる。一方、現実の巨大卵塔型人工島。その王座につく「Bishop」はみずから洋服の落としものを回収するため騙馬の「バンカー」にまたがり、塔のふもと（オキソ）の浜に構える「金と銀」の家を訪ねる。その家の裏手に飛来してきた78体の不気味な人形「サンクス」は、光の商人「牙儈」によれば、いつかの浜に流れついたチェス駒であるらしいのだが、その真実こそ不確かなものだ。明くる日、それぞれの故郷をめぐる彼らの欲望が「エリカ」の作る〈旅の機械〉に集結し、塔の上階（タマメ）を目指す〈チェス・ゲーム〉を駆動するまでは———
         </p>
       </div>
     </section>
@@ -127,8 +157,24 @@
                   onload="this.closest('.flyer-frame').classList.add('is-loaded'); this.closest('.flyer-btn').setAttribute('aria-disabled','false');"
                   onerror="this.style.display='none';"
                 >
-                <div class="flyer-placeholder placeholder-front">
-                  <p class="placeholder-vertical">卵塔</p>
+                <div class="flyer-placeholder placeholder-front" aria-hidden="true">
+                  <span class="glyph-pair glyph-pair-col placeholder-glyphs">
+                    <img
+                      src="./images/ran.png"
+                      alt=""
+                      class="glyph-img glyph-ran"
+                      decoding="async"
+                      onerror="this.closest('.glyph-pair').classList.add('is-fallback');"
+                    >
+                    <img
+                      src="./images/tou.png"
+                      alt=""
+                      class="glyph-img glyph-tou"
+                      decoding="async"
+                      onerror="this.closest('.glyph-pair').classList.add('is-fallback');"
+                    >
+                    <span class="glyph-fallback glyph-fallback-card">卵塔</span>
+                  </span>
                   <p class="placeholder-status">表面　準備中</p>
                 </div>
               </div>
@@ -362,6 +408,6 @@
   <!-- URLコピー通知 -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./script.js?v=3"></script>
+  <script src="./script.js?v=5"></script>
 </body>
 </html>
