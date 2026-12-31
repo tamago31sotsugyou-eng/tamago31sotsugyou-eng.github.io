@@ -4,13 +4,14 @@
 :root {
   --bg: #ffffff;           /* 背景（白） */
   --sky: #9eb0c2;          /* 二色目（仮ビラ・SNSアイコンの水色） */
-  --sky-hover: #8ea2b6;    /* ボタンhover時の水色（わずかに濃く） */
+  --sky-hover: #8ea2b6;    /* ボタンhover時の水色 */
   --sky-tint: #f3f6f9;     /* 予約枠などに使うごく薄い水色 */
-  --line: #dce4ec;         /* 区切り線（薄い水色寄りグレー） */
+  --line: #dce4ec;         /* 区切り線 */
   --ink: #181c20;          /* 本文・見出し文字 */
   --muted: #5b6672;        /* 日付・注釈文字 */
   --font-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
   --font-serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-title: "Kaisei Tokumin", "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
   --header-h: 56px;
 }
 
@@ -177,24 +178,50 @@ section {
 }
 
 .hero-unit {
-  margin: 0 0 1.25rem;
+  margin: 0 0 1.4rem;
   font-size: 0.88rem;
   letter-spacing: 0.08em;
   line-height: 1.75;
   color: var(--muted);
 }
 
+/* タイトル「卵塔」：仮ビラ画像があれば表示、なければ近似の縦長オールド明朝で表示 */
 .hero-title {
   margin: 0;
-  font-family: var(--font-serif);
-  font-size: clamp(3rem, 8vw, 5.2rem);
-  font-weight: 700;
-  letter-spacing: 0.24em;
+  padding-block: 0.14em;
   line-height: 1.1;
 }
 
+.hero-title-img {
+  display: none;
+  width: auto;
+  height: clamp(3.6rem, 9vw, 5.8rem);
+  max-width: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hero-title.has-logo .hero-title-img {
+  display: block;
+}
+
+.hero-title.has-logo .hero-title-text {
+  display: none;
+}
+
+.hero-title-text {
+  display: inline-block;
+  font-family: var(--font-title);
+  font-size: clamp(3rem, 8vw, 5.2rem);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #0b0c0e;
+  transform: scale(0.84, 1.18);
+  transform-origin: left center;
+}
+
 .hero-credit {
-  margin: 0.9rem 0 2rem;
+  margin: 1.15rem 0 2rem;
   font-family: var(--font-serif);
   font-size: 1rem;
   letter-spacing: 0.12em;
@@ -227,7 +254,7 @@ section {
   gap: 1rem 1.5rem;
 }
 
-/* 仮ビラ・SNSアイコンと揃えた静かな水色の正方形 */
+/* 右側の水色正方形（仮ビラ縦書き画像があれば表示、なければ近似書体） */
 .hero-mark {
   width: 220px;
   aspect-ratio: 1;
@@ -238,14 +265,37 @@ section {
   justify-self: end;
 }
 
-.hero-mark span {
+.hero-mark.has-logo {
+  padding: 18px;
+}
+
+.hero-mark-img {
+  display: none;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.hero-mark.has-logo .hero-mark-img {
+  display: block;
+}
+
+.hero-mark.has-logo .hero-mark-text {
+  display: none;
+}
+
+.hero-mark-text {
   writing-mode: vertical-rl;
-  font-family: var(--font-serif);
-  font-size: 3.4rem;
-  font-weight: 500;
-  letter-spacing: 0.28em;
+  font-family: var(--font-title);
+  font-size: 3.1rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
   line-height: 1;
-  color: var(--ink);
+  padding-top: 0.14em;
+  color: #0b0c0e;
+  transform: scale(0.84, 1.15);
+  transform-origin: center center;
 }
 
 /* ボタン・リンク（静止・フラット） */
@@ -296,32 +346,6 @@ section {
 
 .text-link:hover {
   background: var(--sky-tint);
-}
-
-/* お知らせ */
-.news-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid var(--line);
-}
-
-.news-item {
-  display: grid;
-  grid-template-columns: 112px 1fr;
-  gap: 0.3rem 1.5rem;
-  padding-block: 0.95rem;
-  border-bottom: 1px solid var(--line);
-  font-size: 0.94rem;
-}
-
-.news-item time {
-  color: var(--muted);
-  font-variant-numeric: tabular-nums;
-}
-
-.news-item p {
-  margin: 0;
 }
 
 /* あらすじ・劇団紹介 */
@@ -429,11 +453,15 @@ section {
 .placeholder-vertical {
   margin: auto 0;
   writing-mode: vertical-rl;
-  font-family: var(--font-serif);
+  font-family: var(--font-title);
   font-size: clamp(3rem, 6vw, 4.4rem);
-  font-weight: 500;
-  letter-spacing: 0.28em;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  padding-top: 0.16em;
   line-height: 1;
+  color: #0b0c0e;
+  transform: scale(0.84, 1.15);
+  transform-origin: center center;
 }
 
 .placeholder-label {
@@ -789,8 +817,12 @@ a.sns-row:hover {
     justify-self: start;
   }
 
-  .hero-mark span {
-    font-size: 2rem;
+  .hero-mark.has-logo {
+    padding: 10px;
+  }
+
+  .hero-mark-text {
+    font-size: 1.75rem;
   }
 
   .hero-actions .btn {
@@ -802,7 +834,6 @@ a.sns-row:hover {
     grid-template-columns: 1fr;
   }
 
-  .news-item,
   .info-row,
   .staff-row {
     grid-template-columns: 1fr;
