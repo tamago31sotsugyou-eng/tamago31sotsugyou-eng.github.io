@@ -185,39 +185,87 @@ section {
   color: var(--muted);
 }
 
-/* タイトル「卵塔」：仮ビラ画像があれば表示、なければ近似の縦長オールド明朝で表示 */
 .hero-title {
   margin: 0;
-  padding-block: 0.14em;
-  line-height: 1.1;
+  line-height: 1;
 }
 
-.hero-title-img {
-  display: none;
+/* 卵（ran.png）と塔（tou.png）の共通ペア表示 */
+.glyph-pair {
+  display: inline-flex;
+  align-items: center;
+}
+
+.glyph-pair-row {
+  flex-direction: row;
+  gap: clamp(0.25rem, 0.7vw, 0.45rem);
+}
+
+.glyph-pair-col {
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+}
+
+.glyph-img {
   width: auto;
-  height: clamp(3.6rem, 9vw, 5.8rem);
-  max-width: 100%;
+  max-width: none;
+  flex-shrink: 0;
+  align-self: center;
   object-fit: contain;
-  mix-blend-mode: multiply;
+  mix-blend-mode: multiply; /* 白背景を透過して下の白・水色に馴染ませる */
 }
 
-.hero-title.has-logo .hero-title-img {
-  display: block;
+/* メインタイトル（横並び）のサイズ：卵と塔のインク高さを合わせる */
+.glyph-pair-row .glyph-ran {
+  height: clamp(5.2rem, 11vw, 7.2rem);
 }
 
-.hero-title.has-logo .hero-title-text {
+.glyph-pair-row .glyph-tou {
+  height: clamp(5.08rem, 10.75vw, 7.04rem);
+}
+
+/* 画像が読み込めなかった時の文字フォールバック */
+.glyph-fallback {
+  display: none;
+  font-family: var(--font-title);
+  font-weight: 700;
+  color: #0b0c0e;
+  line-height: 1;
+}
+
+.glyph-pair.is-fallback .glyph-img {
   display: none;
 }
 
-.hero-title-text {
+.glyph-pair.is-fallback .glyph-fallback {
   display: inline-block;
-  font-family: var(--font-title);
+}
+
+.glyph-fallback-row {
   font-size: clamp(3rem, 8vw, 5.2rem);
-  font-weight: 700;
   letter-spacing: 0.14em;
-  color: #0b0c0e;
+  padding-block: 0.14em;
   transform: scale(0.84, 1.18);
   transform-origin: left center;
+}
+
+.glyph-fallback-col {
+  writing-mode: vertical-rl;
+  font-size: 3.1rem;
+  letter-spacing: 0.14em;
+  padding-top: 0.14em;
+  transform: scale(0.84, 1.15);
+  transform-origin: center center;
+}
+
+.glyph-fallback-card {
+  writing-mode: vertical-rl;
+  font-size: clamp(3rem, 6vw, 4.4rem);
+  letter-spacing: 0.16em;
+  padding-top: 0.16em;
+  transform: scale(0.84, 1.15);
+  transform-origin: center center;
 }
 
 .hero-credit {
@@ -254,7 +302,7 @@ section {
   gap: 1rem 1.5rem;
 }
 
-/* 右側の水色正方形（仮ビラ縦書き画像があれば表示、なければ近似書体） */
+/* 右側の水色正方形（縦並びの「卵塔」） */
 .hero-mark {
   width: 220px;
   aspect-ratio: 1;
@@ -265,37 +313,12 @@ section {
   justify-self: end;
 }
 
-.hero-mark.has-logo {
-  padding: 18px;
+.hero-mark .glyph-ran {
+  height: 86px;
 }
 
-.hero-mark-img {
-  display: none;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  mix-blend-mode: multiply;
-}
-
-.hero-mark.has-logo .hero-mark-img {
-  display: block;
-}
-
-.hero-mark.has-logo .hero-mark-text {
-  display: none;
-}
-
-.hero-mark-text {
-  writing-mode: vertical-rl;
-  font-family: var(--font-title);
-  font-size: 3.1rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  line-height: 1;
-  padding-top: 0.14em;
-  color: #0b0c0e;
-  transform: scale(0.84, 1.15);
-  transform-origin: center center;
+.hero-mark .glyph-tou {
+  height: 84px;
 }
 
 /* ボタン・リンク（静止・フラット） */
@@ -450,18 +473,16 @@ section {
   color: var(--ink);
 }
 
-.placeholder-vertical {
-  margin: auto 0;
-  writing-mode: vertical-rl;
-  font-family: var(--font-title);
-  font-size: clamp(3rem, 6vw, 4.4rem);
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  padding-top: 0.16em;
-  line-height: 1;
-  color: #0b0c0e;
-  transform: scale(0.84, 1.15);
-  transform-origin: center center;
+.placeholder-glyphs {
+  margin-block: auto;
+}
+
+.placeholder-front .glyph-ran {
+  height: clamp(7rem, 15vw, 10rem);
+}
+
+.placeholder-front .glyph-tou {
+  height: clamp(6.84rem, 14.66vw, 9.77rem);
 }
 
 .placeholder-label {
@@ -817,11 +838,15 @@ a.sns-row:hover {
     justify-self: start;
   }
 
-  .hero-mark.has-logo {
-    padding: 10px;
+  .hero-mark .glyph-ran {
+    height: 42px;
   }
 
-  .hero-mark-text {
+  .hero-mark .glyph-tou {
+    height: 41px;
+  }
+
+  .glyph-fallback-col {
     font-size: 1.75rem;
   }
 
@@ -838,42 +863,4 @@ a.sns-row:hover {
   .staff-row {
     grid-template-columns: 1fr;
   }
-   /* ran.png と tou.png を直接並べる設定 */
-.hero-title-pair {
-  display: flex;
-  align-items: center;
-  gap: clamp(0.2rem, 0.6vw, 0.45rem);
-}
-
-.hero-glyph {
-  height: clamp(3.8rem, 9.5vw, 6.2rem);
-  width: auto;
-  mix-blend-mode: multiply;
-}
-
-.hero-mark-pair {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 14px;
-  gap: 0;
-}
-
-.hero-mark-glyph {
-  height: 92px;
-  width: auto;
-  mix-blend-mode: multiply;
-}
-
-@media (max-width: 720px) {
-  .hero-mark-pair {
-    padding: 8px;
-  }
-
-  .hero-mark-glyph {
-    height: 44px;
-  }
-}
-
 }
