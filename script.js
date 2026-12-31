@@ -23,16 +23,10 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  /* タイトルロゴ画像のキャッシュ済み読み込み判定 */
-  document.querySelectorAll(".hero-title-img").forEach((img) => {
-    if (img.complete && img.naturalWidth > 0) {
-      img.closest(".hero-title")?.classList.add("has-logo");
-    }
-  });
-
-  document.querySelectorAll(".hero-mark-img").forEach((img) => {
-    if (img.complete && img.naturalWidth > 0) {
-      img.closest(".hero-mark")?.classList.add("has-logo");
+  /* タイトル文字画像の読み込み失敗時フォールバック判定 */
+  document.querySelectorAll(".glyph-img").forEach((img) => {
+    if (img.complete && img.naturalWidth === 0) {
+      img.closest(".glyph-pair")?.classList.add("is-fallback");
     }
   });
 
