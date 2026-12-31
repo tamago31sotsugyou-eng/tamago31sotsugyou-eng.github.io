@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@700&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./style.css?v=3">
+  <link rel="stylesheet" href="./style.css?v=4">
 </head>
 <body>
   <!-- ヘッダー（白背景・固定1行） -->
@@ -57,16 +57,11 @@
       <div class="container hero-grid">
         <div class="hero-body">
           <p class="hero-unit">劇団ケッペキ 2026年度卒業公演<br>卒業ユニット Catch me! エッグトス公演</p>
-          <h1 class="hero-title">
-            <img
-              src="./images/title-logo.png"
-              alt="卵塔"
-              class="hero-title-img"
-              onload="this.closest('.hero-title').classList.add('has-logo');"
-              onerror="this.style.display='none';"
-            >
-            <span class="hero-title-text">卵塔</span>
-          </h1>
+          <h1 class="hero-title hero-title-pair">
+  <img src="./images/ran.png" alt="卵塔" class="hero-glyph">
+  <img src="./images/tou.png" alt="" class="hero-glyph">
+</h1>
+
           <p class="hero-credit">作・演出　髙野皓太</p>
 
           <div class="hero-meta">
@@ -82,16 +77,11 @@
           </div>
         </div>
 
-        <div class="hero-mark" aria-hidden="true">
-          <img
-            src="./images/title-logo-vertical.png"
-            alt=""
-            class="hero-mark-img"
-            onload="this.closest('.hero-mark').classList.add('has-logo');"
-            onerror="this.style.display='none';"
-          >
-          <span class="hero-mark-text">卵塔</span>
-        </div>
+        <div class="hero-mark hero-mark-pair" aria-hidden="true">
+  <img src="./images/ran.png" alt="" class="hero-mark-glyph">
+  <img src="./images/tou.png" alt="" class="hero-mark-glyph">
+</div>
+
       </div>
     </section>
 
