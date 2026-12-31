@@ -23,6 +23,19 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  /* タイトルロゴ画像のキャッシュ済み読み込み判定 */
+  document.querySelectorAll(".hero-title-img").forEach((img) => {
+    if (img.complete && img.naturalWidth > 0) {
+      img.closest(".hero-title")?.classList.add("has-logo");
+    }
+  });
+
+  document.querySelectorAll(".hero-mark-img").forEach((img) => {
+    if (img.complete && img.naturalWidth > 0) {
+      img.closest(".hero-mark")?.classList.add("has-logo");
+    }
+  });
+
   /* フライヤー画像の読み込み判定と拡大表示 */
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightboxImg");
