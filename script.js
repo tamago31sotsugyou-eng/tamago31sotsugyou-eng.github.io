@@ -1,22 +1,18 @@
-document.documentElement.classList.add("js-ready");
-
 document.addEventListener("DOMContentLoaded", () => {
-  /* 開閉式メニュー */
+  /* スマホ用メニューの開閉（静止切り替え） */
   const menuToggle = document.getElementById("menuToggle");
-  const menuOverlay = document.getElementById("menuOverlay");
+  const headerNav = document.getElementById("headerNav");
   const menuLinks = document.querySelectorAll("[data-menu-link]");
 
   const setMenuOpen = (isOpen) => {
-    if (!menuToggle || !menuOverlay) return;
+    if (!menuToggle || !headerNav) return;
     menuToggle.setAttribute("aria-expanded", String(isOpen));
     menuToggle.setAttribute("aria-label", isOpen ? "メニューを閉じる" : "メニューを開く");
-    menuToggle.querySelector(".menu-toggle-label").textContent = isOpen ? "CLOSE" : "MENU";
-    menuOverlay.classList.toggle("is-open", isOpen);
-    menuOverlay.setAttribute("aria-hidden", String(!isOpen));
-    document.body.classList.toggle("is-locked", isOpen);
+    menuToggle.textContent = isOpen ? "閉じる" : "メニュー";
+    headerNav.classList.toggle("is-open", isOpen);
   };
 
-  if (menuToggle && menuOverlay) {
+  if (menuToggle && headerNav) {
     menuToggle.addEventListener("click", () => {
       const expanded = menuToggle.getAttribute("aria-expanded") === "true";
       setMenuOpen(!expanded);
@@ -27,7 +23,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  /* ビラ画像の読み込み判定 & ライトボックス拡大表示 */
+  /* フライヤー画像の読み込み判定と拡大表示 */
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightboxImg");
   const lightboxCaption = document.getElementById("lightboxCaption");
@@ -94,7 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "Escape") {
       if (lightbox && lightbox.classList.contains("is-open")) {
         closeLightbox();
-      } else if (menuOverlay && menuOverlay.classList.contains("is-open")) {
+      } else if (headerNav && headerNav.classList.contains("is-open")) {
         setMenuOpen(false);
         if (menuToggle) menuToggle.focus();
       }
@@ -113,7 +109,7 @@ document.addEventListener("DOMContentLoaded", () => {
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       toast.classList.remove("is-show");
-    }, 2400);
+    }, 2200);
   };
 
   if (copyUrlBtn) {
@@ -135,24 +131,5 @@ document.addEventListener("DOMContentLoaded", () => {
         showToast("URLをコピーしました");
       }
     });
-  }
-
-  /* スクロール時のフェード表示 */
-  const revealTargets = document.querySelectorAll("[data-reveal]");
-  if ("IntersectionObserver" in window && revealTargets.length) {
-    const observer = new IntersectionObserver(
-      (entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            obs.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-    revealTargets.forEach((el) => observer.observe(el));
-  } else {
-    revealTargets.forEach((el) => el.classList.add("is-visible"));
   }
 });
