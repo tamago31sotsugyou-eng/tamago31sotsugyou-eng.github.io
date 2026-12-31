@@ -1,1 +1,517 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>『卵塔』｜劇団ケッペキ 2026年度卒業公演 特設サイト</title>
+  <meta name="description" content="劇団ケッペキ 2026年度卒業公演『卵塔』（作・演出：高野皓太）。2027年2月26日(金)・27日(土)、SPACE LFAN（旧：スペース・イサン）にて上演。">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0d1014">
+
+  <!-- SNSシェア用（OGP）：公開URLが確定したら下の2行の https://〜 を実際のURLへ書き換えてください -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="劇団ケッペキ 2026年度卒業公演『卵塔』">
+  <meta property="og:title" content="『卵塔』｜劇団ケッペキ 2026年度卒業公演">
+  <meta property="og:description" content="頭に光球を戴く巨大卵塔型人工島。そのふもとで22年ぶりに現実を授かった半身の男が、玉座へと向かう〈旅の機械〉の稼働中に、ある〈チェス・ゲーム〉を提案する―――">
+  <meta property="og:url" content="https://example.github.io/your-repo/">
+  <meta property="og:image" content="https://example.github.io/your-repo/images/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Webフォント（Google Fonts：未読込時はOS標準フォントで表示） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- 固定ヘッダー -->
+  <header class="site-header">
+    <a href="#top" class="brand" aria-label="ページ最上部へ戻る">
+      <span class="brand-group">劇団ケッペキ 2026年度卒業公演</span>
+      <span class="brand-title">『卵塔』</span>
+    </a>
+    <button
+      type="button"
+      id="menuToggle"
+      class="menu-toggle"
+      aria-controls="menuOverlay"
+      aria-expanded="false"
+      aria-label="メニューを開く"
+    >
+      <span class="menu-toggle-label">MENU</span>
+      <span class="menu-toggle-icon" aria-hidden="true"></span>
+    </button>
+  </header>
+
+  <!-- 全画面開閉メニュー -->
+  <nav id="menuOverlay" class="menu-overlay" aria-hidden="true" aria-label="サイト内メニュー">
+    <ul class="menu-list">
+      <li><a href="#top" data-menu-link><span>01</span>TOP</a></li>
+      <li><a href="#news" data-menu-link><span>02</span>NEWS</a></li>
+      <li><a href="#story" data-menu-link><span>03</span>STORY</a></li>
+      <li><a href="#flyer" data-menu-link><span>04</span>FLYER</a></li>
+      <li><a href="#info" data-menu-link><span>05</span>INFORMATION</a></li>
+      <li><a href="#cast" data-menu-link><span>06</span>CAST &amp; STAFF</a></li>
+      <li><a href="#ticket" data-menu-link><span>07</span>TICKET</a></li>
+      <li><a href="#about" data-menu-link><span>08</span>ABOUT</a></li>
+      <li><a href="#sns" data-menu-link><span>09</span>SNS / CONTACT</a></li>
+    </ul>
+    <p class="menu-note">2027.2.26(金) – 2.27(土) / SPACE LFAN（旧：スペース・イサン）</p>
+  </nav>
+
+  <main>
+    <!-- ファーストビュー（HERO） -->
+    <section id="top" class="hero">
+      <div class="hero-orb" aria-hidden="true"></div>
+      <div class="hero-vertical" aria-hidden="true">卵塔</div>
+
+      <div class="container hero-inner">
+        <p class="hero-unit">劇団ケッペキ 2026年度卒業公演<br>卒業ユニット Catch me! エッグトス公演</p>
+        <h1 class="hero-title">卵塔</h1>
+        <p class="hero-en" lang="en">RANTOU</p>
+        <p class="hero-credit">作・演出　高野皓太</p>
+
+        <p class="hero-lead">
+          頭に光球を戴く巨大卵塔型人工島。<br>
+          そのふもとで22年ぶりに現実を授かった半身の男が、<br>
+          玉座へと向かう〈旅の機械〉の稼働中に、<br>
+          ある〈チェス・ゲーム〉を提案する―――
+        </p>
+
+        <div class="hero-meta">
+          <p class="hero-date">2027.2.26<span>（金）</span>13:00 / 18:00　—　2.27<span>（土）</span>13:00 / 18:00</p>
+          <p class="hero-venue">SPACE LFAN（旧：スペース・イサン）</p>
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://tally.so/r/GezgXp" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            チケットを予約する ↗
+          </a>
+          <a href="#info" class="btn btn-ghost">公演概要を見る</a>
+        </div>
+      </div>
+
+      <a href="#news" class="scroll-cue" aria-label="下にスクロール">
+        <span>SCROLL</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 流れる帯コピー -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>劇団ケッペキ 2026年度卒業公演『卵塔』</span>
+          <span class="marquee-dot">/</span>
+          <span>Catch me! エッグトス公演</span>
+          <span class="marquee-dot">/</span>
+          <span>作・演出 高野皓太</span>
+          <span class="marquee-dot">/</span>
+          <span>2027年2月26日(金)・27日(土)</span>
+          <span class="marquee-dot">/</span>
+          <span>SPACE LFAN</span>
+          <span class="marquee-dot">/</span>
+        </div>
+        <div class="marquee-group">
+          <span>劇団ケッペキ 2026年度卒業公演『卵塔』</span>
+          <span class="marquee-dot">/</span>
+          <span>Catch me! エッグトス公演</span>
+          <span class="marquee-dot">/</span>
+          <span>作・演出 高野皓太</span>
+          <span class="marquee-dot">/</span>
+          <span>2027年2月26日(金)・27日(土)</span>
+          <span class="marquee-dot">/</span>
+          <span>SPACE LFAN</span>
+          <span class="marquee-dot">/</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEWS -->
+    <section id="news" class="section" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <p class="section-en" lang="en">NEWS</p>
+          <h2 class="section-ja">お知らせ</h2>
+        </div>
+        <ul class="news-list">
+          <li class="news-item">
+            <time class="news-date" datetime="2027-01-01">2027.01.01</time>
+            <p class="news-text"><span class="tag-new">NEW</span>特設サイトを公開しました。フライヤー画像・会場アクセス等の詳細は順次更新します。</p>
+          </li>
+          <li class="news-item">
+            <time class="news-date" datetime="2027-01-01">2027.01.01</time>
+            <p class="news-text">ご予約受付フォームは下記「チケット・ご予約」よりご覧いただけます。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- あらすじ -->
+    <section id="story" class="section section-alt" data-reveal>
+      <div class="container container-narrow">
+        <div class="section-head">
+          <p class="section-en" lang="en">STORY</p>
+          <h2 class="section-ja">あらすじ</h2>
+        </div>
+        <blockquote class="story-lead">
+          頭に光球を戴く巨大卵塔型人工島。<br>
+          そのふもとで22年ぶりに現実を授かった半身の男が、<br>
+          玉座へと向かう〈旅の機械〉の稼働中に、<br>
+          ある〈チェス・ゲーム〉を提案する―――
+        </blockquote>
+        <p class="story-body">
+          22年前の夏越の祓。半年の欲望を「こも」の輪にくぐらせて清算する日に「美丈夫」は、零と七を結ぶ水鏡のむこうへ足〉を滑らせてしまった。物語は、謎の祭司「請け花」が彼に22年越しの現実を授けるところから始まる。一方、現実の巨大卵塔型人工島。その王座につく「Bishop」はみずから洋服の落としものを回収するため騙馬の「バンカー」にまたがり、塔のふもと（オキソ）の浜に構える「金と銀」の家を訪ねる。その家の裏手に飛来してきた78体の不気味な人形「サンクス」は、光の商人「牙僧」によれば、の浜に流れついたチェス駒であるらしいのだが、その真実こそ不確かなものだ。明くる日、それぞれの故郷をめぐる彼らの欲望が「エリカ」の作る〈旅の機械〉に集結し、塔の上階（タマメ）を目指す〈チェス・ゲーム〉を駆動するまでは―
+        </p>
+      </div>
+    </section>
+
+    <!-- フライヤー（本ビラ表・裏）：images/ へ同名画像を置くだけで自動差し替え -->
+    <section id="flyer" class="section" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <p class="section-en" lang="en">FLYER</p>
+          <h2 class="section-ja">公演フライヤー</h2>
+        </div>
+        <p class="section-desc">フライヤー画像は公開準備中です。掲載後はタップ（クリック）で拡大できます。</p>
+
+        <div class="flyer-grid">
+          <!-- 表面 -->
+          <figure class="flyer-card">
+            <button
+              type="button"
+              class="flyer-btn"
+              data-lightbox-trigger
+              data-caption="『卵塔』フライヤー 表面"
+              aria-label="フライヤー表面を拡大表示"
+              aria-disabled="true"
+            >
+              <div class="flyer-frame">
+                <img
+                  src="./images/flyer-front.jpg"
+                  alt="劇団ケッペキ 2026年度卒業公演『卵塔』フライヤー表面"
+                  class="flyer-img"
+                  loading="eager"
+                  decoding="async"
+                  onload="this.closest('.flyer-frame').classList.add('is-loaded'); this.closest('.flyer-btn').setAttribute('aria-disabled','false');"
+                >
+                <div class="flyer-placeholder">
+                  <div class="placeholder-orb" aria-hidden="true"></div>
+                  <p class="placeholder-kicker" lang="en">FRONT / VISUAL</p>
+                  <p class="placeholder-title-vertical">卵塔</p>
+                  <div class="placeholder-bottom">
+                    <p class="placeholder-status" lang="en">COMING SOON</p>
+                    <p class="placeholder-foot">2027.2.26 – 2.27</p>
+                  </div>
+                </div>
+              </div>
+            </button>
+            <figcaption class="flyer-caption">
+              <span lang="en">FRONT</span>（表面）
+            </figcaption>
+          </figure>
+
+          <!-- 裏面 -->
+          <figure class="flyer-card">
+            <button
+              type="button"
+              class="flyer-btn"
+              data-lightbox-trigger
+              data-caption="『卵塔』フライヤー 裏面"
+              aria-label="フライヤー裏面を拡大表示"
+              aria-disabled="true"
+            >
+              <div class="flyer-frame">
+                <img
+                  src="./images/flyer-back.jpg"
+                  alt="劇団ケッペキ 2026年度卒業公演『卵塔』フライヤー裏面"
+                  class="flyer-img"
+                  loading="eager"
+                  decoding="async"
+                  onload="this.closest('.flyer-frame').classList.add('is-loaded'); this.closest('.flyer-btn').setAttribute('aria-disabled','false');"
+                >
+                <div class="flyer-placeholder placeholder-back">
+                  <p class="placeholder-kicker" lang="en">BACK / INFORMATION</p>
+                  <p class="placeholder-sub">劇団ケッペキ 2026年度卒業公演<br>『卵塔』</p>
+                  <div class="placeholder-bottom">
+                    <p class="placeholder-status" lang="en">COMING SOON</p>
+                    <p class="placeholder-foot">フライヤー裏面・詳細順次公開</p>
+                  </div>
+                </div>
+              </div>
+            </button>
+            <figcaption class="flyer-caption">
+              <span lang="en">BACK</span>（裏面）
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 公演概要 -->
+    <section id="info" class="section section-alt" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <p class="section-en" lang="en">INFORMATION</p>
+          <h2 class="section-ja">公演概要</h2>
+        </div>
+
+        <dl class="info-list">
+          <div class="info-row">
+            <dt>公演名</dt>
+            <dd>
+              <p class="text-strong">劇団ケッペキ 2026年度卒業公演『卵塔』</p>
+              <p class="note-sm">劇団ケッペキ 2026年度卒業ユニット Catch me! エッグトス公演</p>
+            </dd>
+          </div>
+
+          <div class="info-row">
+            <dt>作・演出</dt>
+            <dd>高野皓太</dd>
+          </div>
+
+          <div class="info-row">
+            <dt>日時</dt>
+            <dd>
+              <p>2027年2月26日（金）・2月27日（土）［全4ステージ］</p>
+              <div class="table-wrap">
+                <table class="schedule-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">日付</th>
+                      <th scope="col">昼の回</th>
+                      <th scope="col">夜の回</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>2/26（金）</td>
+                      <td>13:00</td>
+                      <td>18:00</td>
+                    </tr>
+                    <tr>
+                      <td>2/27（土）</td>
+                      <td>13:00</td>
+                      <td>18:00</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="note-sm">※開場・受付開始は各ステージ開演の30分前です。<br>※上演時間は約100分を予定しています。</p>
+            </dd>
+          </div>
+
+          <div class="info-row">
+            <dt>料金</dt>
+            <dd>
+              <ul class="price-list">
+                <li><span class="price-label">一般</span><span>予約 <strong>2,000円</strong> ／ 当日 <strong>2,500円</strong></span></li>
+                <li><span class="price-label">U25</span><span>予約 <strong>1,500円</strong> ／ 当日 <strong>2,000円</strong></span></li>
+              </ul>
+              <ul class="bullet-list note-sm">
+                <li>料金は当日受付にてお支払いください。決済方法は現金のみとなります。</li>
+                <li>U25の方は、当日受付で年齢の確認できる身分証をご提示ください。</li>
+              </ul>
+            </dd>
+          </div>
+
+          <div class="info-row">
+            <dt>会場</dt>
+            <dd>
+              <p class="text-strong">SPACE LFAN（旧：スペース・イサン）</p>
+              <p class="note-sm">※最寄駅・アクセス詳細・地図は確定次第、本ページに掲載します。</p>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- キャスト・スタッフ -->
+    <section id="cast" class="section" data-reveal>
+      <div class="container">
+        <div class="section-head">
+          <p class="section-en" lang="en">CAST &amp; STAFF</p>
+          <h2 class="section-ja">出演・スタッフ</h2>
+        </div>
+
+        <h3 class="sub-head">出演</h3>
+        <ul class="cast-grid">
+          <li class="cast-item"><span class="cast-role">美丈夫</span><span class="cast-name">板垣大稀</span></li>
+          <li class="cast-item"><span class="cast-role">金座</span><span class="cast-name">川村仁以花</span></li>
+          <li class="cast-item"><span class="cast-role">銀座</span><span class="cast-name">宮野真一</span></li>
+          <li class="cast-item"><span class="cast-role">Bishop</span><span class="cast-name">小沼智佳</span></li>
+          <li class="cast-item"><span class="cast-role">まこも</span><span class="cast-name">岡田歩香</span></li>
+          <li class="cast-item"><span class="cast-role">みこも</span><span class="cast-name">三木のあき</span></li>
+          <li class="cast-item"><span class="cast-role">役馬（バンカー）</span><span class="cast-name">濱名涼</span></li>
+          <li class="cast-item"><span class="cast-role"><ruby>牙儈<rt>すあい</rt></ruby></span><span class="cast-name">向谷陸</span></li>
+          <li class="cast-item"><span class="cast-role">サンク1</span><span class="cast-name">渡邉結菜</span></li>
+          <li class="cast-item"><span class="cast-role">サンク2</span><span class="cast-name">外山史</span></li>
+          <li class="cast-item"><span class="cast-role">サンク78</span><span class="cast-name">長谷川真優</span></li>
+          <li class="cast-item"><span class="cast-role">エリカ</span><span class="cast-name">池田小春</span></li>
+          <li class="cast-item"><span class="cast-role">請け花</span><span class="cast-name">田川小夏</span></li>
+          <li class="cast-item"><span class="cast-role">叡</span><span class="cast-name">藤井椿</span></li>
+        </ul>
+
+        <h3 class="sub-head sub-head-gap">スタッフ</h3>
+        <dl class="staff-grid">
+          <div class="staff-row">
+            <dt>企画責任</dt>
+            <dd>田川小夏　三木のあき</dd>
+          </div>
+          <div class="staff-row">
+            <dt>舞台監督</dt>
+            <dd>池田小春　川村仁以花</dd>
+          </div>
+          <div class="staff-row">
+            <dt>作・演出</dt>
+            <dd>高野皓太</dd>
+          </div>
+          <div class="staff-row">
+            <dt>舞台美術</dt>
+            <dd>池田小春　川村仁以花</dd>
+          </div>
+          <div class="staff-row">
+            <dt>音響</dt>
+            <dd>藤井椿　松田恭直</dd>
+          </div>
+          <div class="staff-row">
+            <dt>照明</dt>
+            <dd>向谷陸　宮野真一</dd>
+          </div>
+          <div class="staff-row">
+            <dt>映像</dt>
+            <dd>小沼智佳　齊藤瑶平</dd>
+          </div>
+          <div class="staff-row">
+            <dt>衣装小道具</dt>
+            <dd>田川小夏　長谷川真優　松田恭直　三木のあき</dd>
+          </div>
+          <div class="staff-row">
+            <dt>制作</dt>
+            <dd>渡邉結菜　齊藤瑶平　藤井椿　松田恭直</dd>
+          </div>
+          <div class="staff-row">
+            <dt>宣伝美術</dt>
+            <dd>小沼智佳　三木のあき</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- チケット予約 -->
+    <section id="ticket" class="section section-alt" data-reveal>
+      <div class="container container-narrow">
+        <div class="section-head">
+          <p class="section-en" lang="en">TICKET</p>
+          <h2 class="section-ja">ご予約・チケット</h2>
+        </div>
+
+        <div class="ticket-card">
+          <p class="ticket-status">劇団ケッペキ 2026年度卒業公演『卵塔』予約フォーム</p>
+          <p class="ticket-copy">
+            下記ボタンより外部予約フォーム（Tally）へ移動してお申し込みください。<br>
+            当日は開演30分前より受付を開始します（当日現金精算・U25は年齢確認書類をご提示ください）。
+          </p>
+          <a href="https://tally.so/r/GezgXp" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+            チケットを予約する（Tally 予約フォーム）↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 劇団紹介 -->
+    <section id="about" class="section" data-reveal>
+      <div class="container container-narrow">
+        <div class="section-head">
+          <p class="section-en" lang="en">ABOUT</p>
+          <h2 class="section-ja">劇団ケッペキとは</h2>
+        </div>
+        <p class="story-body">
+          京都大学公認の演劇サークル。京都の学生を中心に約100人が在籍しており、今年で結成35年を迎える。新入団員常時募集中。
+        </p>
+        <div class="about-links">
+          <a href="https://keppeki.github.io/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            劇団ケッペキ 公式HP ↗
+          </a>
+          <a href="https://x.com/g_keppeki" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            公式 X (@g_keppeki) ↗
+          </a>
+          <a href="https://www.instagram.com/g_keppeki/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            公式 Instagram (@g_keppeki) ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 各種SNS・お問い合わせ -->
+    <section id="sns" class="section section-alt" data-reveal>
+      <div class="container container-narrow">
+        <div class="section-head">
+          <p class="section-en" lang="en">SNS &amp; CONTACT</p>
+          <h2 class="section-ja">公式SNS・お問い合わせ</h2>
+        </div>
+
+        <div class="sns-grid">
+          <a href="https://x.com/rantou2026" target="_blank" rel="noopener noreferrer" class="sns-card">
+            <svg class="sns-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+            <div>
+              <span class="sns-name">卒業公演『卵塔』公式 X</span>
+              <span class="sns-handle">@rantou2026</span>
+            </div>
+            <span class="sns-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a href="https://www.instagram.com/rantou.2026/" target="_blank" rel="noopener noreferrer" class="sns-card">
+            <svg class="sns-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+            </svg>
+            <div>
+              <span class="sns-name">卒業公演『卵塔』公式 Instagram</span>
+              <span class="sns-handle">@rantou.2026</span>
+            </div>
+            <span class="sns-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="contact-box">
+          <p class="contact-label">公演に関するお問い合わせ</p>
+          <p><a href="mailto:tamago.31sotsugyou@gmail.com" class="text-link">tamago.31sotsugyou@gmail.com</a></p>
+        </div>
+
+        <div class="share-row">
+          <button type="button" id="copyUrlBtn" class="btn btn-ghost">このページのURLをコピー</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-credit">劇団ケッペキ 2026年度卒業ユニット Catch me! エッグトス公演『卵塔』</p>
+        <p class="footer-copy">&copy; 2027 劇団ケッペキ / 『卵塔』</p>
+      </div>
+      <a href="#top" class="page-top">PAGE TOP ↑</a>
+    </div>
+  </footer>
+
+  <!-- ビラ拡大表示用ライトボックス -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="フライヤー拡大表示">
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="閉じる">CLOSE ×</button>
+    <figure class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" class="lightbox-img">
+      <figcaption id="lightboxCaption" class="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- URLコピー通知 -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
 
