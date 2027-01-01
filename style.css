@@ -868,3 +868,14 @@ a.sns-row:hover {
     grid-template-columns: 1fr;
   }
 }
+/* トップ右側のアイコン画像（差し替え用） */
+.hero-mark {
+  overflow: hidden;
+}
+
+.hero-mark-img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
